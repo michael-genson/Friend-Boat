@@ -300,7 +300,7 @@ wheels = [
 
 [[package]]
 name = "friend-boat"
-version = "1.4.13"
+version = "1.4.14"
 source = { virtual = "." }
 dependencies = [
     { name = "py-cord", extra = ["voice"] },
